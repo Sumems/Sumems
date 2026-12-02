@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges">
+  <!-- Minimalist 16x16 pixel cat-head & visor emblem (Light Mode: #17150F ink + #B3271A/#E8B931 eyes) -->
+  <path fill="#17150F" d="M2 1h2v1h1v1h1v1h4V3h1V2h1V1h2v10h-1v2h-2v1H5v-1H3v-2H2V1z"/>
+  <path fill="#F1EBDA" d="M4 5h8v6H4V5z"/>
+  <path fill="#17150F" d="M5 7h2v2H5V7zm4 0h2v2H9V7z"/>
+  <path fill="#B3271A" d="M7 9h2v1H7V9z"/>
+</svg>
